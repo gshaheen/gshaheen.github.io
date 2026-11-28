@@ -1,107 +1,82 @@
 ---
-name: George Shaheen Hyper-Minimal Portfolio
-description: Hyper-minimal, understated single-mode personal portfolio and project showcase on ultra light grey
+name: George Shaheen Lyrical Specimen Portfolio
+description: Gracious, swooping, minimally whimsical single-mode personal portfolio on ultra light paper grey
 colors:
   bg: "#f4f4f5"
-  text-primary: "#111827"
-  text-muted: "#52525b"
-  link: "#09090b"
-  link-hover: "#1d4ed8"
-  blue-dot: "#2563eb"
-  border: "rgba(0, 0, 0, 0.08)"
+  ink: "#141518"
+  ink-muted: "#52535a"
+  rule: "rgba(20, 21, 24, 0.13)"
+  rule-strong: "rgba(20, 21, 24, 0.28)"
+  accent: "#1d4ed8"
+  accent-dot: "#2563eb"
 typography:
   root:
     fontSize: "16px"
   display:
-    fontFamily: "Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-    fontSize: "1.85rem"
-    fontWeight: 600
-    lineHeight: 1.2
+    fontFamily: "Spectral, Georgia, 'Times New Roman', serif"
+    fontSize: "clamp(2.25rem, 5.4vw, 2.95rem)"
+    fontWeight: 300
+    lineHeight: 1.04
     letterSpacing: "-0.025em"
   title:
-    fontFamily: "Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-    fontSize: "1.15rem"
-    fontWeight: 600
-    lineHeight: 1.3
-    letterSpacing: "-0.015em"
+    fontFamily: "Spectral, Georgia, 'Times New Roman', serif"
+    fontSize: "1.55rem"
+    fontWeight: 300
+    lineHeight: 1.12
+    letterSpacing: "-0.02em"
   body:
     fontFamily: "Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-    fontSize: "0.95rem"
+    fontSize: "0.94rem"
     fontWeight: 400
-    lineHeight: 1.55
+    lineHeight: 1.65
     letterSpacing: "normal"
   mono:
     fontFamily: "JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace"
-    fontSize: "0.875rem"
+    fontSize: "0.84rem"
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: "normal"
   mono-sm:
     fontFamily: "JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace"
-    fontSize: "0.825rem"
+    fontSize: "0.8125rem"
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: "normal"
   mono-xs:
     fontFamily: "JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace"
-    fontSize: "0.75rem"
+    fontSize: "0.74rem"
     fontWeight: 400
     lineHeight: 1.5
-    letterSpacing: "normal"
+    letterSpacing: "0.03em"
 spacing:
-  sm: "0.85rem"
-  md: "1.5rem"
-  lg: "2.25rem"
-  xl: "4rem"
-  container: "9rem 2rem 10rem"
+  page-max: "700px"
+  row-py: "1.85rem"
+  action-gap: "1.5rem"
+  touch-min: "44px"
 ---
 
 ## Overview
 
-A hyper-minimal, distraction-free personal portfolio for George Shaheen. Built on an ultra light grey background (`#f4f4f5`) with stark editorial restraint: no marketing fluff, no self-aggrandizing manifestos, no dark/light mode toggles, and no cards inside cards. Just name, essential links, and super clean project links with succinct descriptions.
+A gracious, swooping, minimally whimsical personal portfolio for George Shaheen on a single-mode ultra light grey paper ground (`#f4f4f5`). Pairs light calligraphic `Spectral` serif typography (mixing upright and italic poise) with `Sora` descriptions, `JetBrains Mono` metadata, tapered ink hairlines, a single swooping calligraphic SVG divider, an interactive gossamer silk-thread `<canvas>`, and a razor-sharp cropped pixel-art portrait (`gshaheen_sprite.png`) that hops gently and plucks the silk threads on click.
 
 ## Colors
 
-- **Ultra Light Grey Ground**: Single mode `#f4f4f5` (clean, calm, architectural paper feel).
-- **Ink Primary**: Deep near-black `#111827` (16.2:1 contrast against ground).
-- **Muted Neutral**: Crisp charcoal `#52525b` for project descriptions (7.1:1 contrast, well above WCAG AA).
-- **Interactive Links**: Default muted hairline underline; on hover, shifts to a dotted redline (`#dc2626` / `#b91c1c`) with an animated traveling shimmer.
+- **Paper Ground**: Single mode `#f4f4f5`.
+- **Primary Ink**: Deep charcoal `#141518` (>16:1 contrast against ground).
+- **Muted Slate**: `#52535a` for descriptions, domain tags, and colophon (~7.0:1 contrast).
+- **Tapered Hairlines**: `rgba(20, 21, 24, 0.13)` fading softly to transparent at both ends; `rgba(20, 21, 24, 0.28)` for resting link underlines and the swooping header arc.
+- **Cobalt Accent**: `#1d4ed8` hover/focus ink, swoop-rule inflection dot, four-point spark SVG, and central silk filament; `#2563eb` dotted shimmer underline (~6.5:1 contrast).
 
 ## Typography
 
-- **Name / Heading**: `Sora` semi-bold (`1.85rem`, `-0.025em` tracking).
-- **Project Titles**: `Sora` semi-bold (`1.15rem`, `-0.015em` tracking).
-- **Descriptions**: `Sora` regular (`0.95rem`, line height 1.55).
-- **Navigation & Actions**: `JetBrains Mono` (`0.875rem` / `0.825rem`).
+- **Name / Display**: `Spectral` light (`300`), `clamp(2.25rem, 5.4vw, 2.95rem)`, with `shaheen` set in italic for lyrical contrast.
+- **Project Titles**: `Spectral` light (`300`), `1.55rem`, clickable links that glide `+4px` into italic cobalt with an emerging 9×9 four-point star SVG on hover/focus.
+- **Descriptions**: `Sora` regular (`0.94rem`, line height `1.65`, `52ch` measure, natural sentence case).
+- **Metadata & Actions**: `JetBrains Mono` with `tabular-nums`.
 
-## Layout
+## Components & Signature Interactions
 
-- Centered, narrow reading measure (`max-width: 580px`) with generous vertical whitespace (`6rem` mobile, `9rem` desktop).
-- Clean vertical flow without containers, boxes, or side-tabs.
-
-## Elevation & Depth
-
-- Completely flat typographic hierarchy. Depth is created entirely through whitespace, font weight, and contrast.
-- Zero shadows, zero borders on cards, zero artificial elevation.
-
-## Shapes
-
-- Native rectangular flow with zero decorative rounded containers.
-
-## Components
-
-- **Social Links**: Inline monospaced text links with subtle hairline underline decoration.
-- **Project Items**: Simple title, concise one-line description, and monospaced action links (`live`, `site`, `source`).
-- **Ambient Coordinate Canvas**: A quiet, low-contrast interactive coordinate field on `<canvas>` that gently deflects around pointer movement without demanding visual attention.
-
-## Do's and Don'ts
-
-### Do:
-- Keep copy ruthlessly concise (one sentence per project).
-- Preserve generous whitespace.
-- Rely on typography, alignment, and spacing rather than cards or containers.
-
-### Don't:
-- Never add bio explanations, manifestos, or marketing jargon.
-- Never add light/dark mode toggles; the site is intentionally single-mode ultra light grey.
-- Never add borders, cards, or elevation boxes around projects.
+- **Swooping Silk Thread Canvas (`#ribbon-canvas`)**: Three gossamer quadratic-Bezier filaments arcing diagonally across `#f4f4f5` (two translucent graphite, one whisper-soft cobalt). Bends gently toward desktop pointer movement with damped spring physics, ripples when the pixel sprite is tapped, settles to stillness (`cancelAnimationFrame`) when idle, pauses on `document.hidden`, and disables completely under `prefers-reduced-motion: reduce`.
+- **Swooping Header Divider (`.swoop-rule`)**: Single `non-scaling-stroke` calligraphic SVG arc with a tiny cobalt inflection dot separating header and projects.
+- **Interactive Pixel Seal (`gshaheen_sprite.png`)**: Tightly cropped `144×280` sprite rendered at `36×70` CSS px (`image-rendering: pixelated`) inside a ≥44px `<button>` that performs a gentle elastic hop and plucks the background silk threads when clicked.
+- **Interactive Links**: Minimum `44px` touch target height, authored 10×10 SVG external-arrow indicators, project-scoped `aria-label`s noting `(opens in new tab)`, full `:focus-visible` and `:active` parity, and crisp transparent-backed cobalt dotted shimmer on hover/focus.
