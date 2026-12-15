@@ -2,935 +2,220 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>george shaheen</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="George Shaheen — software, tools, and side projects.">
-  <meta name="theme-color" content="#f4f4f5">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index of /georgeshaheen</title>
+  <meta name="description" content="George Shaheen — GitHub, LinkedIn, and theinstant.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://georgeshaheen.com/">
-  <link rel="icon" type="image/png" href="gshaheen_sprite.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <meta property="og:title" content="george shaheen">
-  <meta property="og:description" content="Software, tools, and side projects — dispatch, theinstant.cc, allocations.">
+  <meta property="og:title" content="Index of /georgeshaheen">
+  <meta property="og:description" content="GitHub, LinkedIn, and theinstant.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://georgeshaheen.com/">
 
-  <!-- Fonts: Spectral (gracious light & italic serif) + Sora (clean grotesque) + JetBrains Mono (tabular metadata) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
-
   <style>
     :root {
-      --bg: #f4f4f5;
-      --ink: #141518;
-      --ink-muted: #52535a;
-      --rule: rgba(20, 21, 24, 0.13);
-      --rule-strong: rgba(20, 21, 24, 0.28);
-      --accent: #1d4ed8;
-      --accent-dot: #2563eb;
-      --font-serif: 'Spectral', Georgia, 'Times New Roman', serif;
-      --font-sans: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace;
-      --ease-grace: cubic-bezier(0.22, 1, 0.36, 1);
-      --ease-hop: cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+      --bg: #ffffff;
+      --ink: #000000;
+      --link: #0000ee;
+      --link-visited: #551a8b;
+      --link-active: #cc0000;
+      --font-serif: 'Times New Roman', Times, serif;
+      --font-mono: 'Courier New', Courier, monospace;
     }
 
     html {
       background-color: var(--bg);
       color: var(--ink);
-      font-size: 16px;
-      scrollbar-color: rgba(20, 21, 24, 0.22) var(--bg);
-      scrollbar-width: thin;
+      color-scheme: light;
     }
 
     body {
+      margin: 1.5rem 2rem;
       background-color: var(--bg);
       color: var(--ink);
-      font-family: var(--font-sans);
-      line-height: 1.6;
-      min-height: 100dvh;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-wrap: pretty;
+      font-family: var(--font-serif);
+      line-height: 1.5;
     }
 
     ::selection {
-      background: var(--ink);
+      background-color: var(--link);
       color: var(--bg);
     }
 
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
     }
 
-    /* Ambient Event-Driven Swooping Silk Thread Canvas */
-    #ribbon-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Main Column */
-    .page {
-      position: relative;
-      z-index: 1;
-      max-width: 700px;
-      margin: 0 auto;
-      padding: clamp(3.75rem, 10vh, 7rem) 1.5rem 5.5rem;
-    }
-
-    @media (min-width: 640px) {
-      .page {
-        padding: clamp(4.75rem, 11vh, 7.5rem) 2.5rem 6.5rem;
-      }
-    }
-
-    /* Header — Gracious Serif Lockup + Whimsical Pixel Seal */
-    .site-header {
-      display: flex;
-      align-items: flex-end;
-      gap: 1.5rem;
-      padding-bottom: 1.75rem;
-    }
-
-    .sprite-btn {
-      flex: 0 0 auto;
-      appearance: none;
-      border: none;
-      background: transparent;
-      padding: 0;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: flex-end;
-      justify-content: center;
-      min-width: 44px;
-      min-height: 70px;
-      margin-left: -4px;
-    }
-
-    .sprite-seal {
-      width: 36px;
-      height: 70px;
-      display: block;
-      image-rendering: pixelated;
-      image-rendering: crisp-edges;
-      transform-origin: bottom center;
-      transition: transform 0.55s var(--ease-hop);
-    }
-
-    .sprite-btn:hover .sprite-seal,
-    .sprite-btn:focus-visible .sprite-seal {
-      transform: translateY(-6px) rotate(-2.5deg);
-    }
-
-    .sprite-btn.is-hopping .sprite-seal {
-      animation: gentleHop 0.65s var(--ease-hop);
-    }
-
-    @keyframes gentleHop {
-      0%   { transform: translateY(0) rotate(0deg); }
-      38%  { transform: translateY(-11px) rotate(-4deg); }
-      70%  { transform: translateY(1px) rotate(1.5deg); }
-      100% { transform: translateY(0) rotate(0deg); }
-    }
-
-    .identity {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    h1.name {
+    h1 {
       font-family: var(--font-serif);
-      font-size: clamp(2.25rem, 5.4vw, 2.95rem);
-      font-weight: 300;
-      letter-spacing: -0.025em;
-      line-height: 1.04;
-      color: var(--ink);
-      text-wrap: balance;
-      margin-bottom: 0.1rem;
+      font-size: clamp(1.5rem, 1.35rem + 0.75vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 1rem;
     }
 
-    h1.name em {
-      font-style: italic;
-      font-weight: 300;
-      letter-spacing: -0.015em;
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.5rem;
+    .index-header,
+    .index-list {
       font-family: var(--font-mono);
-      font-size: 0.84rem;
-      font-variant-numeric: tabular-nums;
-      margin-top: -0.05rem;
-      margin-bottom: -0.55rem;
+      font-size: 0.9375rem;
+      line-height: 1.75;
     }
 
-    /* Swooping Calligraphic Hairline Divider */
-    .swoop-rule {
-      display: block;
-      width: 100%;
-      height: 28px;
-      overflow: visible;
-      color: var(--rule-strong);
-      margin-bottom: 1.25rem;
-    }
-
-    /* Interactive Links — 44px Touch Targets + Crisp Cobalt Dotted Shimmer */
-    .shimmer-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      min-height: 44px;
-      color: var(--ink);
-      text-decoration: none;
-      transition: color 0.22s var(--ease-grace), opacity 0.14s ease;
-    }
-
-    .shimmer-link .link-text {
-      position: relative;
-      display: inline-block;
-      padding-bottom: 2px;
-    }
-
-    .shimmer-link .link-text::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 1px;
-      background-color: var(--rule-strong);
-      transition: background-color 0.2s ease;
-    }
-
-    .shimmer-link .ext-arrow {
-      width: 10px;
-      height: 10px;
-      flex: 0 0 auto;
-      opacity: 0.5;
-      transform: translate(0, 0);
-      transition: transform 0.35s var(--ease-grace), opacity 0.22s ease;
-    }
-
-    .shimmer-link:hover,
-    .shimmer-link:focus-visible {
-      color: var(--accent);
-    }
-
-    .shimmer-link:hover .ext-arrow,
-    .shimmer-link:focus-visible .ext-arrow {
-      opacity: 1;
-      transform: translate(2px, -2px);
-    }
-
-    .shimmer-link:hover .link-text::after,
-    .shimmer-link:focus-visible .link-text::after {
-      height: 2px;
-      background-color: transparent;
-      background-image: radial-gradient(circle 1px at 1px 1px, var(--accent-dot) 1px, transparent 0);
-      background-size: 4px 2px;
-      background-repeat: repeat-x;
-      -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.3) 100%);
-      mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.3) 100%);
-      -webkit-mask-size: 200% 100%;
-      mask-size: 200% 100%;
-      animation: dottedShimmer 1.15s linear infinite;
-    }
-
-    .shimmer-link:active,
-    .project-title-link:active {
-      opacity: 0.7;
-    }
-
-    @keyframes dottedShimmer {
-      0% {
-        -webkit-mask-position: 100% 0;
-        mask-position: 100% 0;
-      }
-      100% {
-        -webkit-mask-position: -100% 0;
-        mask-position: -100% 0;
-      }
-    }
-
-    /* Projects Ledger */
-    .ledger-bar {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 0.5rem;
-    }
-
-    h2.section-title {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      color: var(--ink-muted);
-    }
-
-    .ledger-count {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 0.92rem;
-      color: var(--ink-muted);
-    }
-
-    .projects-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .project-row {
-      position: relative;
+    .index-header {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.25rem;
-      padding: 1.65rem 0;
+      grid-template-columns: 21ch minmax(0, 1fr);
+      margin: 0;
     }
 
-    /* Tapered Ink Hairline Between Rows */
-    .project-row + .project-row::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, var(--rule) 10%, var(--rule) 90%, transparent 100%);
+    hr {
+      margin: 0.45rem 0;
     }
 
-    .project-row:first-child {
-      padding-top: 1.15rem;
+    .index-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
     }
 
-    @media (min-width: 640px) {
-      .project-row {
-        grid-template-columns: 12.25rem 1fr;
-        gap: 1.75rem;
-        align-items: start;
-        padding: 1.85rem 0;
-      }
-
-      .project-row:first-child {
-        padding-top: 1.25rem;
-      }
+    .index-row {
+      display: grid;
+      grid-template-columns: 21ch minmax(0, 1fr);
+      align-items: baseline;
+      padding-block: 0.25rem;
     }
 
-    .project-meta {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    h3.project-name {
-      font-family: var(--font-serif);
-      font-size: 1.55rem;
-      font-weight: 300;
-      letter-spacing: -0.02em;
-      line-height: 1.12;
-      color: var(--ink);
-      text-wrap: balance;
-      margin-top: -0.45rem;
-      margin-bottom: -0.35rem;
-    }
-
-    .project-title-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      min-height: 44px;
-      color: inherit;
-      text-decoration: none;
-      transition: color 0.28s var(--ease-grace), transform 0.45s var(--ease-grace), opacity 0.14s ease;
-    }
-
-    .project-title-link .title-text {
-      position: relative;
+    .index-link {
+      justify-self: start;
       display: inline-block;
-      transition: font-style 0.2s ease;
+      line-height: 1.25;
+      padding-block: 0;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
-    .project-title-link .spark {
-      width: 9px;
-      height: 9px;
-      flex: 0 0 auto;
-      color: var(--accent);
-      opacity: 0;
-      transform: scale(0.4) rotate(-35deg);
-      transition: opacity 0.35s var(--ease-grace), transform 0.5s var(--ease-hop);
+    .index-link:link {
+      color: var(--link);
     }
 
-    .project-title-link:hover,
-    .project-title-link:focus-visible {
-      color: var(--accent);
-      transform: translateX(4px);
+    .index-link:visited {
+      color: var(--link-visited);
     }
 
-    .project-title-link:hover .title-text,
-    .project-title-link:focus-visible .title-text {
-      font-style: italic;
+    .index-link:active {
+      color: var(--link-active);
     }
 
-    .project-title-link:hover .spark,
-    .project-title-link:focus-visible .spark {
-      opacity: 1;
-      transform: scale(1) rotate(0deg);
+    .index-link:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
     }
 
-    .project-domain {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-variant-numeric: tabular-nums;
-      color: var(--ink-muted);
-      letter-spacing: 0.03em;
-      margin-top: 0.2rem;
+    .index-url {
+      overflow-wrap: break-word;
     }
 
-    .project-body {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    .project-desc {
-      font-size: 0.94rem;
-      color: var(--ink-muted);
-      line-height: 1.65;
-      max-width: 52ch;
-    }
-
-    .project-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.5rem;
-      font-family: var(--font-mono);
-      font-size: 0.8125rem;
-      font-variant-numeric: tabular-nums;
-      margin-top: 0.05rem;
-      margin-bottom: -0.6rem;
-    }
-
-    /* Footer — Quiet Swooping Colophon */
-    .site-footer {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-top: 1.5rem;
-      padding-top: 1.5rem;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-variant-numeric: tabular-nums;
-      color: var(--ink-muted);
-    }
-
-    .site-footer::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, var(--rule) 12%, var(--rule) 88%, transparent 100%);
-    }
-
-    .footer-flourish {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
+    address {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 0.88rem;
-      color: var(--ink-muted);
+      font-size: 0.9rem;
+      margin-top: 0.9rem;
     }
 
-    .footer-star {
-      width: 9px;
-      height: 9px;
-      opacity: 0.65;
+    /* Mobile reflow (< 512px) */
+    @media (max-width: 32rem) {
+      body {
+        margin: 1.25rem 1rem;
+      }
+
+      .index-header {
+        display: block;
+      }
+
+      .index-header-loc {
+        display: none;
+      }
+
+      .index-row {
+        grid-template-columns: 1fr;
+        padding-block: 0;
+        row-gap: 0.15rem;
+        margin-block: 0.9rem;
+      }
+
+      .index-url {
+        font-size: 0.875rem;
+        line-height: 1.45;
+      }
     }
 
-    /* Accessibility & Reduced Motion */
-    @media (prefers-reduced-motion: reduce) {
-      #ribbon-canvas {
-        display: none !important;
+    /* Coarse touch targets (>= 44px on touch screens) */
+    @media (pointer: coarse) {
+      .index-link {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 2.75rem;
+        padding-block: 0;
       }
+    }
 
-      .sprite-seal,
-      .sprite-btn.is-hopping .sprite-seal,
-      .shimmer-link,
-      .shimmer-link .ext-arrow,
-      .project-title-link,
-      .project-title-link .spark {
-        transition: none !important;
-        animation: none !important;
+    @media (max-width: 32rem) and (pointer: coarse) {
+      .index-row {
+        row-gap: 0;
+        margin-block: 1.15rem;
       }
+    }
 
-      .sprite-btn:hover .sprite-seal,
-      .sprite-btn:focus-visible .sprite-seal,
-      .project-title-link:hover,
-      .project-title-link:focus-visible {
-        transform: none !important;
-      }
-
-      .shimmer-link:hover .link-text::after,
-      .shimmer-link:focus-visible .link-text::after {
-        animation: none !important;
-        -webkit-mask-image: none !important;
-        mask-image: none !important;
+    @media (forced-colors: active) {
+      .index-link:focus-visible {
+        outline: 2px solid Highlight;
+        outline-offset: 2px;
       }
     }
   </style>
 </head>
 <body>
+  <main>
+    <h1>Index of /georgeshaheen</h1>
 
-  <!-- Event-driven swooping silk thread canvas (settles to stillness when idle, pauses when hidden or reduced-motion) -->
-  <canvas id="ribbon-canvas" aria-hidden="true"></canvas>
+    <div class="index-header" aria-hidden="true">
+      <span>Name</span>
+      <span class="index-header-loc">Location</span>
+    </div>
 
-  <div class="page">
+    <hr>
 
-    <header class="site-header">
-      <button type="button" class="sprite-btn" id="sprite-trigger" aria-label="George Shaheen pixel portrait — tap for a gentle ripple">
-        <img
-          src="gshaheen_sprite.png"
-          alt="Pixel-art portrait of George Shaheen"
-          class="sprite-seal"
-          width="144"
-          height="280"
-          decoding="async"
-        >
-      </button>
-      <div class="identity">
-        <h1 class="name">george <em>shaheen</em></h1>
-        <nav class="social-links" aria-label="External profiles">
-          <a
-            href="https://www.linkedin.com/in/georgeshaheen/"
-            class="shimmer-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn profile (opens in new tab)"
-          >
-            <span class="link-text">linkedin</span>
-            <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-            </svg>
-          </a>
-          <a
-            href="https://github.com/gshaheen"
-            class="shimmer-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub profile (opens in new tab)"
-          >
-            <span class="link-text">github</span>
-            <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-            </svg>
-          </a>
-        </nav>
-      </div>
-    </header>
+    <nav aria-label="Directory">
+      <ul class="index-list" role="list">
+        <li class="index-row">
+          <a class="index-link" href="https://github.com/gshaheen" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
+          <span class="index-url">https://github.com/<wbr>gshaheen</span>
+        </li>
+        <li class="index-row">
+          <a class="index-link" href="https://www.linkedin.com/in/georgeshaheen/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>
+          <span class="index-url">https://www.linkedin.com/in/<wbr>georgeshaheen/</span>
+        </li>
+        <li class="index-row">
+          <a class="index-link" href="https://theinstant.cc" target="_blank" rel="noopener noreferrer">theinstant<span class="visually-hidden"> (opens in new tab)</span></a>
+          <span class="index-url">https://theinstant.cc</span>
+        </li>
+      </ul>
+    </nav>
 
-    <!-- Single swooping calligraphic hairline dividing header and work -->
-    <svg class="swoop-rule" viewBox="0 0 640 28" preserveAspectRatio="none" fill="none" aria-hidden="true">
-      <path
-        d="M 0 18 C 145 27, 260 2, 415 14 C 510 21, 585 16, 640 10"
-        stroke="currentColor"
-        stroke-width="1"
-        vector-effect="non-scaling-stroke"
-        opacity="0.65"
-      />
-      <circle cx="415" cy="14" r="1.75" fill="#1d4ed8" opacity="0.7" />
-    </svg>
+    <hr>
+  </main>
 
-    <main>
-      <section class="ledger" aria-labelledby="projects-heading">
-        <div class="ledger-bar">
-          <h2 id="projects-heading" class="section-title">projects</h2>
-          <span class="ledger-count" aria-hidden="true">three works</span>
-        </div>
-
-        <ul class="projects-list">
-
-          <li class="project-row">
-            <article style="display: contents;">
-              <div class="project-meta">
-                <h3 class="project-name">
-                  <a
-                    href="https://dispatch.gshaheen.workers.dev"
-                    class="project-title-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="dispatch — open live app (opens in new tab)"
-                  >
-                    <span class="title-text">dispatch</span>
-                    <svg class="spark" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-                      <path d="M6 0.5C6.5 4.2 7.8 5.5 11.5 6C7.8 6.5 6.5 7.8 6 11.5C5.5 7.8 4.2 6.5 0.5 6C4.2 5.5 5.5 4.2 6 0.5Z" />
-                    </svg>
-                  </a>
-                </h3>
-                <span class="project-domain">edge · git</span>
-              </div>
-              <div class="project-body">
-                <p class="project-desc">A strategic Git platform built for autonomous AI agents and edge orchestration.</p>
-                <div class="project-actions">
-                  <a
-                    href="https://dispatch.gshaheen.workers.dev"
-                    class="shimmer-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="dispatch — live app (opens in new tab)"
-                  >
-                    <span class="link-text">live</span>
-                    <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-                    </svg>
-                  </a>
-                  <a
-                    href="https://github.com/gshaheen/dispatch"
-                    class="shimmer-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="dispatch — source code on GitHub (opens in new tab)"
-                  >
-                    <span class="link-text">source</span>
-                    <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <li class="project-row">
-            <article style="display: contents;">
-              <div class="project-meta">
-                <h3 class="project-name">
-                  <a
-                    href="https://theinstant.cc"
-                    class="project-title-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="theinstant.cc — open site (opens in new tab)"
-                  >
-                    <span class="title-text">theinstant.cc</span>
-                    <svg class="spark" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-                      <path d="M6 0.5C6.5 4.2 7.8 5.5 11.5 6C7.8 6.5 6.5 7.8 6 11.5C5.5 7.8 4.2 6.5 0.5 6C4.2 5.5 5.5 4.2 6 0.5Z" />
-                    </svg>
-                  </a>
-                </h3>
-                <span class="project-domain">web · lab</span>
-              </div>
-              <div class="project-body">
-                <p class="project-desc">An experimental in-browser laboratory of local-first athletic science, cycling, and technical planning tools.</p>
-                <div class="project-actions">
-                  <a
-                    href="https://theinstant.cc"
-                    class="shimmer-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="theinstant.cc — site (opens in new tab)"
-                  >
-                    <span class="link-text">site</span>
-                    <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <li class="project-row">
-            <article style="display: contents;">
-              <div class="project-meta">
-                <h3 class="project-name">
-                  <a
-                    href="https://georgeshaheen.com/allocations/"
-                    class="project-title-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="allocations — open live app (opens in new tab)"
-                  >
-                    <span class="title-text">allocations</span>
-                    <svg class="spark" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-                      <path d="M6 0.5C6.5 4.2 7.8 5.5 11.5 6C7.8 6.5 6.5 7.8 6 11.5C5.5 7.8 4.2 6.5 0.5 6C4.2 5.5 5.5 4.2 6 0.5Z" />
-                    </svg>
-                  </a>
-                </h3>
-                <span class="project-domain">web</span>
-              </div>
-              <div class="project-body">
-                <p class="project-desc">A visual tool for modeling and sharing multi-asset investment portfolios.</p>
-                <div class="project-actions">
-                  <a
-                    href="https://georgeshaheen.com/allocations/"
-                    class="shimmer-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="allocations — live app (opens in new tab)"
-                  >
-                    <span class="link-text">live</span>
-                    <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-                    </svg>
-                  </a>
-                  <a
-                    href="https://github.com/gshaheen/allocations"
-                    class="shimmer-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="allocations — source code on GitHub (opens in new tab)"
-                  >
-                    <span class="link-text">source</span>
-                    <svg class="ext-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M3.5 2.5h6v6M9.2 2.8 2.8 9.2" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-        </ul>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>georgeshaheen.com</span>
-      <span class="footer-flourish">
-        <svg class="footer-star" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-          <path d="M6 0.5C6.5 4.2 7.8 5.5 11.5 6C7.8 6.5 6.5 7.8 6 11.5C5.5 7.8 4.2 6.5 0.5 6C4.2 5.5 5.5 4.2 6 0.5Z" />
-        </svg>
-        <span>selected works</span>
-      </span>
-    </footer>
-
-  </div>
-
-  <script>
-    (function() {
-      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const spriteBtn = document.getElementById('sprite-trigger');
-      const canvas = document.getElementById('ribbon-canvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-
-      let width = 0;
-      let height = 0;
-      let rafId = null;
-
-      // Three gossamer harmonic silk threads arcing diagonally across the paper
-      const THREAD_COUNT = 3;
-      const NODES = 14;
-      let threads = [];
-
-      const pointer = { x: -1000, y: -1000, active: false };
-
-      function buildThreads() {
-        threads = [];
-        for (let t = 0; t < THREAD_COUNT; t++) {
-          const nodes = [];
-          const spread = (t - 1) * 28;
-          for (let i = 0; i < NODES; i++) {
-            const u = i / (NODES - 1);
-            // Swooping S-curve gliding from upper-left margin down toward lower-right
-            const bx = -60 + u * (width + 120);
-            const arch = Math.sin(u * Math.PI * 1.45 - 0.35) * (height * 0.22);
-            const drift = Math.cos(u * Math.PI * 2.1 + t * 0.45) * 26;
-            const by = height * (0.24 + u * 0.56) + arch + drift + spread;
-            nodes.push({ bx, by, x: bx, y: by, vx: 0, vy: 0 });
-          }
-          threads.push({
-            nodes,
-            isAccent: t === 1,
-            alpha: t === 1 ? 0.14 : 0.065,
-            width: t === 1 ? 1.15 : 0.85
-          });
-        }
-      }
-
-      function draw() {
-        ctx.clearRect(0, 0, width, height);
-
-        for (let t = 0; t < threads.length; t++) {
-          const thread = threads[t];
-          const pts = thread.nodes;
-
-          ctx.beginPath();
-          ctx.moveTo(pts[0].x, pts[0].y);
-
-          for (let i = 1; i < pts.length - 1; i++) {
-            const xc = (pts[i].x + pts[i + 1].x) * 0.5;
-            const yc = (pts[i].y + pts[i + 1].y) * 0.5;
-            ctx.quadraticCurveTo(pts[i].x, pts[i].y, xc, yc);
-          }
-          const last = pts[pts.length - 1];
-          ctx.lineTo(last.x, last.y);
-
-          ctx.lineWidth = thread.width;
-          ctx.strokeStyle = thread.isAccent
-            ? `rgba(29, 78, 216, ${thread.alpha})`
-            : `rgba(20, 21, 24, ${thread.alpha})`;
-          ctx.stroke();
-        }
-      }
-
-      function tick() {
-        if (document.hidden || reducedMotion.matches) {
-          rafId = null;
-          return;
-        }
-
-        let moving = false;
-
-        for (let t = 0; t < threads.length; t++) {
-          const pts = threads[t].nodes;
-          const weight = 0.055 + t * 0.012;
-
-          for (let i = 1; i < pts.length - 1; i++) {
-            const n = pts[i];
-            let tx = n.bx;
-            let ty = n.by;
-
-            if (pointer.active) {
-              const dx = pointer.x - n.bx;
-              const dy = pointer.y - n.by;
-              const dist = Math.hypot(dx, dy);
-              const radius = 260;
-
-              if (dist < radius) {
-                const pull = Math.sin((1 - dist / radius) * Math.PI * 0.5);
-                // Gentle gravitational sigh toward pointer, softly offset per filament
-                tx += dx * pull * (0.24 - t * 0.04);
-                ty += dy * pull * (0.28 - t * 0.04);
-              }
-            }
-
-            n.vx = (n.vx + (tx - n.x) * weight) * 0.84;
-            n.vy = (n.vy + (ty - n.y) * weight) * 0.84;
-            n.x += n.vx;
-            n.y += n.vy;
-
-            if (Math.abs(n.vx) > 0.03 || Math.abs(n.vy) > 0.03 || Math.abs(tx - n.x) > 0.15 || Math.abs(ty - n.y) > 0.15) {
-              moving = true;
-            } else {
-              n.x = tx;
-              n.y = ty;
-              n.vx = 0;
-              n.vy = 0;
-            }
-          }
-        }
-
-        draw();
-
-        if (moving) {
-          rafId = requestAnimationFrame(tick);
-        } else {
-          rafId = null;
-        }
-      }
-
-      function wake() {
-        if (document.hidden || reducedMotion.matches) return;
-        if (rafId === null) {
-          rafId = requestAnimationFrame(tick);
-        }
-      }
-
-      function pluckThreads(originX, originY) {
-        if (reducedMotion.matches) return;
-        for (let t = 0; t < threads.length; t++) {
-          const pts = threads[t].nodes;
-          for (let i = 1; i < pts.length - 1; i++) {
-            const n = pts[i];
-            const dist = Math.hypot(n.x - originX, n.y - originY);
-            const impulse = Math.max(0, 1 - dist / 620) * (14 - t * 2.5);
-            n.vy -= impulse * (i % 2 === 0 ? 1 : -0.65);
-          }
-        }
-        wake();
-      }
-
-      function resize() {
-        const dpr = window.devicePixelRatio || 1;
-        width = window.innerWidth;
-        height = window.innerHeight;
-        canvas.width = Math.floor(width * dpr);
-        canvas.height = Math.floor(height * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        buildThreads();
-        if (!reducedMotion.matches) draw();
-      }
-
-      if (spriteBtn) {
-        spriteBtn.addEventListener('click', () => {
-          if (reducedMotion.matches) return;
-          spriteBtn.classList.remove('is-hopping');
-          void spriteBtn.offsetWidth;
-          spriteBtn.classList.add('is-hopping');
-          const rect = spriteBtn.getBoundingClientRect();
-          pluckThreads(rect.left + rect.width / 2, rect.top + rect.height / 2);
-        });
-      }
-
-      if (!reducedMotion.matches) {
-        window.addEventListener('resize', resize, { passive: true });
-
-        window.addEventListener('pointermove', (e) => {
-          if (e.pointerType === 'touch') return;
-          pointer.x = e.clientX;
-          pointer.y = e.clientY;
-          pointer.active = true;
-          wake();
-        }, { passive: true });
-
-        document.documentElement.addEventListener('pointerleave', () => {
-          pointer.active = false;
-          wake();
-        }, { passive: true });
-
-        document.addEventListener('visibilitychange', () => {
-          if (document.hidden && rafId !== null) {
-            cancelAnimationFrame(rafId);
-            rafId = null;
-          }
-        });
-
-        reducedMotion.addEventListener('change', (e) => {
-          if (e.matches && rafId !== null) {
-            cancelAnimationFrame(rafId);
-            rafId = null;
-            ctx.clearRect(0, 0, width, height);
-          }
-        });
-
-        resize();
-      }
-    })();
-  </script>
+  <footer>
+    <address>georgeshaheen.com</address>
+  </footer>
 </body>
 </html>

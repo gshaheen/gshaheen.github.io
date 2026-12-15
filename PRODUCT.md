@@ -8,51 +8,48 @@ web
 
 ## Stack
 
-Clean, zero-dependency static HTML5/CSS/JS with custom-crafted typography, cropped pixel-art seal, and an event-driven ambient registration canvas. Zero build step, instant GitHub Pages deployment.
+Zero-dependency, ultra-minimal static HTML5 with lightweight inline CSS recreating a 1996 Apache `Index of /` server directory listing. Zero JavaScript, zero external fonts, zero build step, instant GitHub Pages deployment.
 
 ## Users
 
-Visitors, leaders, founders, and technical peers seeking a direct, high-signal overview of George Shaheen's side project engineering work.
+Visitors, colleagues, founders, and technical peers looking for direct links to George Shaheen's primary online presence and work.
 
 ## Product Purpose
 
-A hyper-minimal, oddly elegant personal portfolio that lets the work speak for itself without contrived bios, manifestos, or self-explanations.
+A super-minimal, early-web personal directory styled as a raw 1996 server index (`Index of /georgeshaheen`), pointing exclusively to GitHub, LinkedIn, and theinstant without bios, project blurbs, or modern CSS ornament.
 
 ## Positioning
 
-Architectural editorial minimalism: stark, calm, distraction-free, with a quiet personal signature. Pairs an ultra light grey specimen ledger, direct project links, a razor-sharp pixel-art portrait seal, and an understated event-driven registration field.
+Early-web raw HTML minimalism: unadorned white document ground, native browser Times serif heading and `<address>` footer, native `<hr>` rules, `Courier New` monospace column listing, and classic unvisited/visited blue and purple underlined links.
 
 ## Operating Context
 
-Desktop and mobile browsers. Single-mode ultra light grey (`#f4f4f5`) environment with no dark/light mode toggles.
+Desktop and mobile browsers. Single-mode classic light browser document (`#ffffff` ground, `#000000` ink, `#0000ee` / `#551a8b` / `#cc0000` link states).
 
 ## Capabilities and Constraints
 
-- Single-mode ultra light grey background (`#f4f4f5`).
-- Direct links to LinkedIn and GitHub.
-- Clean tabular showcase of pinned side projects: Dispatch, theinstant.cc, Allocations.
-- Clickable project titles and super simple one-sentence descriptions.
-- Tightly cropped pixel-art portrait (`gshaheen_sprite.png`) flush-left aligned with the identity header.
-- Event-driven ambient registration canvas that responds quietly to pointer movement and stops cleanly when idle, hidden, or under `prefers-reduced-motion`.
-- High contrast and full accessibility (WCAG AAA contrast on primary text, WCAG AA on muted text, ≥44px touch targets, project-scoped screen-reader labels).
+- Classic 1996 Apache `Index of /georgeshaheen` structure: `<h1>` serif title, monospace `Name` and `Location` listing framed between two native `<hr>` rules, and italic `<address>georgeshaheen.com</address>` footer.
+- Native system typography (`Times New Roman` / `Times` serif for heading and footer; `Courier New` / `Courier` monospace for the directory listing) with zero external font requests.
+- Pure directory content: GitHub (`https://github.com/gshaheen`), LinkedIn (`https://www.linkedin.com/in/georgeshaheen/`), and theinstant (`https://theinstant.cc`) with zero bio or prose descriptions.
+- Pixelated portrait (`gshaheen_sprite.png`) remains completely removed; clean 16×16 monochrome early-web directory SVG favicon (`favicon.svg`).
+- Accessible modern HTML5 underneath: semantic landmarks (`<main>`, `<nav>`, `<footer>`), WCAG AAA text contrast, coarse-pointer ≥44px touch targets, clean responsive reflow down to 320px without mid-word URL slicing, keyboard `:focus-visible`, and Forced Colors Mode support.
 
 ## Brand Commitments
 
 - Owner: George Shaheen
 - Domain: `georgeshaheen.com`
-- Aesthetic: Oddly elegant, hyper-minimal, understated, calm, single-mode ultra light grey.
-- Voice: None required; the work speaks directly.
+- Design System: 1996 Early-Web Raw HTML (`Index of /` Server Directory)
+- Voice: Minimal, unembellished, purely factual.
 
 ## Evidence on Hand
 
-- Featured Side Projects:
-  - `dispatch`: Strategic Git platform for autonomous AI agents and edge orchestration (`https://dispatch.gshaheen.workers.dev`, `https://github.com/gshaheen/dispatch`).
-  - `theinstant.cc`: Experimental in-browser laboratory of local-first athletic science, cycling, and technical planning tools (`https://theinstant.cc`).
-  - `allocations`: Visual portfolio allocation engine (`https://georgeshaheen.com/allocations/`, `https://github.com/gshaheen/allocations`).
-- Professional profiles: LinkedIn (`https://www.linkedin.com/in/georgeshaheen/`), GitHub (`https://github.com/gshaheen`).
+- Direct destinations (exact scope):
+  - GitHub: `https://github.com/gshaheen`
+  - LinkedIn: `https://www.linkedin.com/in/georgeshaheen/`
+  - theinstant: `https://theinstant.cc`
 
 ## Product Principles
 
-1. **Ruthless Subtraction**: Remove everything that does not earn its place. No contrived explanations or self-aggrandizing prose.
-2. **Typography & Hairlines Over Containers**: Structure the page with proportion, editorial serif/mono tension, and architectural hairlines—never cards or boxes.
-3. **Quiet Craft**: Understated details—a crisp pixel seal, a magnetic drafting tick, a cobalt dotted shimmer—that reward attention without demanding it.
+1. **Ruthless Subtraction**: Keep only the `Index of /georgeshaheen` heading, the three destinations with their exact `https://` URLs, native `<hr>` dividers, and the `georgeshaheen.com` `<address>`. No bios, no cards, no icons, no portrait.
+2. **Authentic Early-Web Simplicity**: Let native HTML semantics, system Times/Courier typography, and classic browser link colors carry the entire experience without decorative CSS.
+3. **Quiet Modern Resilience**: Preserve exact 1996 visual simplicity on desktop while delivering strict HTML5 validity, accessible names, touch-friendly spacing on mobile, and clean 320px reflow.

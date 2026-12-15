@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T22:00:30Z",
+  "title": "Design System: George Shaheen Directory",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Document White",
+        "canonical": "oklch(100.0% 0.000 0.0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Document Black",
+        "canonical": "oklch(0.0% 0.000 0.0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Classic Hyperlink Blue",
+        "canonical": "oklch(42.9% 0.297 264.1)",
+        "tonalRamp": [
+          "oklch(15% 0.297 264.1)",
+          "oklch(26% 0.297 264.1)",
+          "oklch(38% 0.297 264.1)",
+          "oklch(50% 0.297 264.1)",
+          "oklch(62% 0.297 264.1)",
+          "oklch(74% 0.297 264.1)",
+          "oklch(85% 0.297 264.1)",
+          "oklch(95% 0.297 264.1)"
+        ]
+      },
+      "link-visited": {
+        "role": "secondary",
+        "displayName": "Visited Plum",
+        "canonical": "oklch(37.8% 0.172 302.2)",
+        "tonalRamp": [
+          "oklch(15% 0.172 302.2)",
+          "oklch(26% 0.172 302.2)",
+          "oklch(38% 0.172 302.2)",
+          "oklch(50% 0.172 302.2)",
+          "oklch(62% 0.172 302.2)",
+          "oklch(74% 0.172 302.2)",
+          "oklch(85% 0.172 302.2)",
+          "oklch(95% 0.172 302.2)"
+        ]
+      },
+      "link-active": {
+        "role": "tertiary",
+        "displayName": "Active Crimson",
+        "canonical": "oklch(53.1% 0.218 29.2)",
+        "tonalRamp": [
+          "oklch(15% 0.218 29.2)",
+          "oklch(26% 0.218 29.2)",
+          "oklch(38% 0.218 29.2)",
+          "oklch(50% 0.218 29.2)",
+          "oklch(62% 0.218 29.2)",
+          "oklch(74% 0.218 29.2)",
+          "oklch(85% 0.218 29.2)",
+          "oklch(95% 0.218 29.2)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Flush-left directory title (Index of /georgeshaheen) in bold native Times serif."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Document root native Times serif baseline."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Fixed-width Courier listing for column headers, desktop directory rows, and hyperlinks."
+      },
+      "mono-compact": {
+        "displayName": "Mono Compact",
+        "purpose": "Compact Courier URL line when directory entries stack below 32rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Italic native Times serif footer signature (<address>georgeshaheen.com</address>)."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "32rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Directory Heading",
+      "kind": "custom",
+      "refersTo": "directory-heading",
+      "description": "Flush-left bold Times serif page title announcing the Apache directory path.",
+      "html": "<h1 class=\"ds-index-heading\">Index of /georgeshaheen</h1>",
+      "css": ".ds-index-heading { background-color: var(--bg, #ffffff); color: var(--ink, #000000); font-family: var(--font-serif, 'Times New Roman', Times, serif); font-size: clamp(1.5rem, 1.35rem + 0.75vw, 1.75rem); font-weight: 700; line-height: 1.25; margin: 0 0 1rem; border-radius: 0; } .ds-index-heading::selection { background-color: var(--link, #0000ee); color: var(--bg, #ffffff); }"
+    },
+    {
+      "name": "Directory Column Header",
+      "kind": "custom",
+      "refersTo": "directory-header",
+      "description": "Monospace 21ch two-column header labeling Name and Location above the opening rule.",
+      "html": "<div class=\"ds-index-header\" aria-hidden=\"true\"><span>Name</span><span class=\"ds-index-header-loc\">Location</span></div>",
+      "css": ".ds-index-header { display: grid; grid-template-columns: 21ch minmax(0, 1fr); margin: 0; background-color: var(--bg, #ffffff); color: var(--ink, #000000); font-family: var(--font-mono, 'Courier New', Courier, monospace); font-size: 0.9375rem; line-height: 1.75; border-radius: 0; } @media (max-width: 32rem) { .ds-index-header { display: block; } .ds-index-header-loc { display: none; } }"
+    },
+    {
+      "name": "Native Horizontal Rule",
+      "kind": "custom",
+      "refersTo": "directory-rule",
+      "description": "Unstyled browser-native <hr> inset divider framing the top and bottom of the directory list.",
+      "html": "<hr class=\"ds-index-rule\">",
+      "css": ".ds-index-rule { width: 100%; margin: 0.45rem 0; border-radius: 0; }"
+    },
+    {
+      "name": "Directory Listing Navigation",
+      "kind": "nav",
+      "refersTo": "directory-nav",
+      "description": "Semantic directory navigation aligning destination links and plaintext https:// URLs on a shared 21ch grid with mobile reflow and coarse-pointer ergonomics.",
+      "html": "<nav class=\"ds-index-nav\" aria-label=\"Directory\"><ul class=\"ds-index-list\" role=\"list\"><li class=\"ds-index-row\"><a class=\"ds-index-link\" href=\"https://github.com/gshaheen\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub<span class=\"ds-visually-hidden\"> (opens in new tab)</span></a><span class=\"ds-index-url\">https://github.com/<wbr>gshaheen</span></li><li class=\"ds-index-row\"><a class=\"ds-index-link\" href=\"https://www.linkedin.com/in/georgeshaheen/\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn<span class=\"ds-visually-hidden\"> (opens in new tab)</span></a><span class=\"ds-index-url\">https://www.linkedin.com/in/<wbr>georgeshaheen/</span></li><li class=\"ds-index-row\"><a class=\"ds-index-link\" href=\"https://theinstant.cc\" target=\"_blank\" rel=\"noopener noreferrer\">theinstant<span class=\"ds-visually-hidden\"> (opens in new tab)</span></a><span class=\"ds-index-url\">https://theinstant.cc</span></li></ul></nav>",
+      "css": ".ds-index-nav { background-color: var(--bg, #ffffff); color: var(--ink, #000000); } .ds-index-list { list-style: none; margin: 0; padding: 0; font-family: var(--font-mono, 'Courier New', Courier, monospace); font-size: 0.9375rem; line-height: 1.75; } .ds-index-row { display: grid; grid-template-columns: 21ch minmax(0, 1fr); align-items: baseline; padding-block: 0.25rem; } .ds-index-link { justify-self: start; display: inline-block; line-height: 1.25; padding-block: 0; text-decoration: underline; text-underline-offset: 2px; border-radius: 0; } .ds-index-link:link { color: var(--link, #0000ee); } .ds-index-link:visited { color: var(--link-visited, #551a8b); } .ds-index-link:active { color: var(--link-active, #cc0000); } .ds-index-link:focus-visible { outline: 2px solid var(--link, #0000ee); outline-offset: 2px; } .ds-index-url { overflow-wrap: break-word; color: var(--ink, #000000); } .ds-visually-hidden:where(:not(:focus-within, :active)) { position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; white-space: nowrap !important; } @media (max-width: 32rem) { .ds-index-row { grid-template-columns: 1fr; padding-block: 0; row-gap: 0.15rem; margin-block: 0.9rem; } .ds-index-url { font-size: 0.875rem; line-height: 1.45; } } @media (pointer: coarse) { .ds-index-link { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding-block: 0; } } @media (max-width: 32rem) and (pointer: coarse) { .ds-index-row { row-gap: 0; margin-block: 1.15rem; } } @media (forced-colors: active) { .ds-index-link:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; } }"
+    },
+    {
+      "name": "Directory Hyperlink",
+      "kind": "custom",
+      "refersTo": "directory-link",
+      "description": "Classic underlined monospace link preserving unvisited blue, visited plum, active crimson, square focus outline, and 44px coarse touch targets.",
+      "html": "<a class=\"ds-link-sample\" href=\"https://github.com/gshaheen\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub<span class=\"ds-link-sr\"> (opens in new tab)</span></a>",
+      "css": ".ds-link-sample { display: inline-block; background-color: var(--bg, #ffffff); font-family: var(--font-mono, 'Courier New', Courier, monospace); font-size: 0.9375rem; line-height: 1.25; padding-block: 0; text-decoration: underline; text-underline-offset: 2px; border-radius: 0; } .ds-link-sample:link { color: var(--link, #0000ee); } .ds-link-sample:visited { color: var(--link-visited, #551a8b); } .ds-link-sample:active { color: var(--link-active, #cc0000); } .ds-link-sample:focus-visible { outline: 2px solid var(--link, #0000ee); outline-offset: 2px; } .ds-link-sample::selection { background-color: var(--link, #0000ee); color: var(--bg, #ffffff); } .ds-link-sr:where(:not(:focus-within, :active)) { position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; white-space: nowrap !important; } @media (pointer: coarse) { .ds-link-sample { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding-block: 0; } } @media (forced-colors: active) { .ds-link-sample:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; } }"
+    },
+    {
+      "name": "Footer Signature",
+      "kind": "custom",
+      "refersTo": "footer-address",
+      "description": "Italic Times serif server signature colophon positioned below the closing horizontal rule.",
+      "html": "<footer class=\"ds-footer\"><address class=\"ds-footer-address\">georgeshaheen.com</address></footer>",
+      "css": ".ds-footer { background-color: var(--bg, #ffffff); } .ds-footer-address { color: var(--ink, #000000); font-family: var(--font-serif, 'Times New Roman', Times, serif); font-style: italic; font-size: 0.9rem; line-height: 1.5; margin-top: 0.9rem; border-radius: 0; }"
+    },
+    {
+      "name": "Monochrome Directory Favicon",
+      "kind": "custom",
+      "refersTo": "directory-favicon",
+      "description": "16x16 integer-grid crisp-edged monochrome folder SVG favicon with three classic hyperlink-blue index lines.",
+      "html": "<span class=\"ds-favicon-wrap\" aria-label=\"Directory favicon\"><svg class=\"ds-favicon-svg\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Directory folder icon\"><rect width=\"16\" height=\"16\" fill=\"#ffffff\"/><rect x=\"2\" y=\"2\" width=\"5\" height=\"1\" fill=\"#000000\"/><rect x=\"1\" y=\"3\" width=\"1\" height=\"10\" fill=\"#000000\"/><rect x=\"7\" y=\"3\" width=\"1\" height=\"1\" fill=\"#000000\"/><rect x=\"7\" y=\"4\" width=\"7\" height=\"1\" fill=\"#000000\"/><rect x=\"14\" y=\"5\" width=\"1\" height=\"8\" fill=\"#000000\"/><rect x=\"2\" y=\"13\" width=\"12\" height=\"1\" fill=\"#000000\"/><rect x=\"4\" y=\"7\" width=\"8\" height=\"1\" fill=\"#0000ee\"/><rect x=\"4\" y=\"9\" width=\"6\" height=\"1\" fill=\"#0000ee\"/><rect x=\"4\" y=\"11\" width=\"7\" height=\"1\" fill=\"#0000ee\"/></svg></span>",
+      "css": ".ds-favicon-wrap { display: inline-flex; align-items: center; justify-content: center; background-color: var(--bg, #ffffff); border-radius: 0; } .ds-favicon-svg { display: block; width: 16px; height: 16px; shape-rendering: crispEdges; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The 1996 Server Index",
+    "overview": "This design system treats the personal web page as a raw, honest 1996 Apache `Index of /` server directory rather than a modern marketing card or portfolio showcase. Every visual decision flows from classic browser document defaults: an unbroken pure-white canvas, high-contrast black ink, native Times serif framing around a fixed-width Courier tabular listing, unstyled native horizontal rules, and immediately legible unvisited, visited, and active hyperlinks.\n\nBeneath that austere 1996 exterior sits quiet modern resilience. CSS Grid replaces fragile `<pre>` whitespace padding so columns align cleanly on desktop and stack without awkward breaks down to 320px viewports, semantic HTML5 landmarks and screen-reader-only external-link notices preserve assistive clarity, coarse-pointer devices expand link hits to 44px, and Forced Colors Mode honors system focus highlights. The system deliberately refuses web fonts, JavaScript, cards, floating windows, shadows, animations, portraits, bios, and decorative CSS.",
+    "keyCharacteristics": [
+      "Unadorned single-mode light document (`#ffffff` ground, `#000000` ink, `color-scheme: light`) with zero surfaces, cards, or decorative chrome.",
+      "Native system typography pairing bold and italic Times serif framing (`<h1>`, `<address>`) with fixed-width Courier monospace columns (`Name`, `Location`, destination links, and plaintext `https://` URLs).",
+      "Classic early-browser hyperlink state triad (`#0000ee` link, `#551a8b` visited, `#cc0000` active) with persistent underlines and crisp square `:focus-visible` outlines.",
+      "Zero-dependency static delivery: zero external fonts, zero JavaScript, zero CSS animations, and a 16×16 crisp-edged monochrome directory SVG favicon.",
+      "Modern structural accessibility underneath early-web presentation: `21ch` grid column alignment, `< 32rem` stacked mobile reflow with `<wbr>` slash breaks, and `2.75rem` coarse-pointer touch targets."
+    ],
+    "rules": [
+      {
+        "name": "The Five-Color Browser Contract Rule",
+        "body": "Every authored pixel across the document and favicon comes strictly from five early-browser colors (`#ffffff`, `#000000`, `#0000ee`, `#551a8b`, `#cc0000`), with zero custom greys, tinted fills, or hover washes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Honored Link-State Rule",
+        "body": "Hyperlinks maintain distinct unvisited (`#0000ee`), visited (`#551a8b`), and active (`#cc0000`) ink with persistent underlines rather than collapsing visited links back into primary blue or removing underlines at rest.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Webfont Rule",
+        "body": "All typography resolves strictly to native `'Times New Roman', Times, serif` and `'Courier New', Courier, monospace` system font stacks; external font stylesheets and font files are never loaded.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serif-Frame, Mono-Index Rule",
+        "body": "Document framing (`<h1>` title and `<address>` signature) stays in Times serif while tabular directory metadata (`Name`, `Location`, destination links, and `https://` URLs) stays in Courier monospace.",
+        "section": "typography"
+      },
+      {
+        "name": "The 21-Character Column Rule",
+        "body": "Desktop column headers and directory rows share a single `21ch minmax(0, 1fr)` grid track so destination URLs align along one fixed character vertical without fragile `<pre>` whitespace padding.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Elevation Document Rule",
+        "body": "Content rests on one flat white plane (`#ffffff`) with zero shadows, gradients, cards, or motion; visual separation is handled exclusively by typography, grid alignment, and native horizontal rules.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Crisp-Edge Square Rule",
+        "body": "Every box, focus outline, horizontal divider, and 16×16 SVG grid primitive stays strictly square (`0px` radius) with no rounded pills, soft corners, or organic curves.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the page on a single pure-white (`#ffffff`) light-mode browser canvas (`color-scheme: light`) with `#000000` ink and zero decorative containers.",
+      "Do pair native `'Times New Roman', Times, serif` for document framing (`<h1>`, `<address>`) with native `'Courier New', Courier, monospace` for column headers, links, and plaintext URLs, loading zero external fonts.",
+      "Do preserve all three classic browser hyperlink states (`#0000ee` unvisited, `#551a8b` visited, `#cc0000` active) with persistent underlines (`text-underline-offset: 2px`) and square `2px solid` `:focus-visible` outlines (`Highlight` in Forced Colors Mode).",
+      "Do align desktop column headers and directory rows on the shared `21ch minmax(0, 1fr)` grid and stack cleanly to one column below `32rem` (`512px`) with `<wbr>` slash breaks and `2.75rem` (`44px`) coarse-pointer touch targets.",
+      "Do frame the directory list with unstyled native `<hr>` rules (`0.45rem` vertical margin) and screen-reader-only `(opens in new tab)` announcements on external links."
+    ],
+    "donts": [
+      "Don't introduce web fonts, JavaScript, CSS animations, hover transitions, shadows, gradients, or rounded corners (`border-radius` remains `0px`).",
+      "Don't wrap directory entries in cards, floating windows, tinted hover rows, chips, or icon-prefixed button pills.",
+      "Don't remove link underlines at rest or collapse `:visited` (`#551a8b`) and `:active` (`#cc0000`) link states back into `#0000ee`.",
+      "Don't add biographical prose, project blurbs, portraits, or decorative chrome outside the `Index of /` heading, column header, link/URL rows, native `<hr>` rules, and `<address>` footer.",
+      "Don't center the document in a narrow card wrapper or replace CSS Grid column alignment with literal `<pre>` whitespace padding that breaks mobile viewports below `32rem`."
+    ]
+  }
+}
