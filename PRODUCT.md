@@ -30,7 +30,7 @@ Desktop and mobile browsers. Single-mode ultra light grey (`#f4f4f5`) environmen
 
 - Single-mode ultra light grey background (`#f4f4f5`).
 - Direct links to LinkedIn and GitHub.
-- Clean tabular showcase of pinned side projects: Dispatch, theinstant.cc, ResourceDeck, Allocations.
+- Clean tabular showcase of pinned side projects: Dispatch, theinstant.cc, Allocations.
 - Clickable project titles and super simple one-sentence descriptions.
 - Tightly cropped pixel-art portrait (`gshaheen_sprite.png`) flush-left aligned with the identity header.
 - Event-driven ambient registration canvas that responds quietly to pointer movement and stops cleanly when idle, hidden, or under `prefers-reduced-motion`.
@@ -48,7 +48,6 @@ Desktop and mobile browsers. Single-mode ultra light grey (`#f4f4f5`) environmen
 - Featured Side Projects:
   - `dispatch`: Strategic Git platform for autonomous AI agents and edge orchestration (`https://dispatch.gshaheen.workers.dev`, `https://github.com/gshaheen/dispatch`).
   - `theinstant.cc`: Experimental in-browser laboratory of local-first athletic science, cycling, and technical planning tools (`https://theinstant.cc`).
-  - `resourcedeck`: Local-first desktop PMO capacity tool (`https://resourcedeck.app`, `https://github.com/gshaheen/resourcedeck`).
   - `allocations`: Visual portfolio allocation engine (`https://georgeshaheen.com/allocations/`, `https://github.com/gshaheen/allocations`).
 - Professional profiles: LinkedIn (`https://www.linkedin.com/in/georgeshaheen/`), GitHub (`https://github.com/gshaheen`).
 
